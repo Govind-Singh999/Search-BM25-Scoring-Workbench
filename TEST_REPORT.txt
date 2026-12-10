@@ -1,0 +1,16 @@
+Local Python 3.13.5
+test_avg (test_main.Tests.test_avg) ... ok
+test_bad_b (test_main.Tests.test_bad_b) ... ok
+test_bad_query (test_main.Tests.test_bad_query) ... ok
+test_cli_bad_json (test_main.Tests.test_cli_bad_json) ... ok
+test_cli_demo (test_main.Tests.test_cli_demo) ... ok
+test_duplicate (test_main.Tests.test_duplicate) ... ok
+test_empty (test_main.Tests.test_empty) ... ok
+test_idf (test_main.Tests.test_idf) ... ok
+test_no_match (test_main.Tests.test_no_match) ... ok
+test_tie (test_main.Tests.test_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.322s
+
+OK

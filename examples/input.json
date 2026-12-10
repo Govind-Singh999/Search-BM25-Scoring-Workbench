@@ -1,0 +1,15 @@
+{
+  "documents": [
+    {
+      "id": "a",
+      "text": "python python data"
+    },
+    {
+      "id": "b",
+      "text": "data science"
+    }
+  ],
+  "query": "Python",
+  "k1": 1.2,
+  "b": 0.75
+}
